@@ -2,3 +2,4 @@ this is a new file with a name file1.txt
 second line added..
 adding third line
 adding fourth line
+adding fifth line
