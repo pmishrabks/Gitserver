@@ -4,3 +4,4 @@ adding third line
 adding fourth line
 adding fifth line
 adding sixth line
+adding 7th line to check how git show command is working
